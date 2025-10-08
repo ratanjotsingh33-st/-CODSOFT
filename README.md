@@ -1,6 +1,4 @@
 # -CODSOFT
-🚀 CodSoft Internship Projects | Machine Learning &amp; Data Science  This repository contains all the projects completed during my CodSoft Internship, covering Machine Learning, Data Analysis, and Predictive Modeling.  Each project demonstrates real-world applications of data science using Python, pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
-💻 CodSoft Internship Projects
 
 Welcome to my CodSoft Internship Project Repository!
 This repository showcases the projects I completed as part of my Machine Learning Internship at CodSoft.
